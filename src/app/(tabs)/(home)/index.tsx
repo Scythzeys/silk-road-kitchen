@@ -50,8 +50,8 @@ const styles = StyleSheet.create({
   scrollContent: { flexGrow: 1 },
   hero: { width: '100%', aspectRatio: 1 / 1, maxHeight: 460, backgroundColor: Colors.primary },
   photo: { position: 'absolute', top: 0, left: 0, right: 0, bottom: 0 },
-  // dark blue at the bottom so the white title is easy to read on the photo
-  shade: { position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, backgroundColor: 'rgba(18,41,77,0.45)' },
+  // dark purple on top so the white title is easy to read on the photo
+  shade: { position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, backgroundColor: 'rgba(45,22,80,0.45)' },
   heroText: { position: 'absolute', left: Spacing.l, right: Spacing.l, bottom: Spacing.l, gap: 2 },
   title: { fontSize: 40, fontFamily: Fonts.display, color: Colors.white },
   subtitle: { fontSize: FontSize.body, color: '#E3E9F3' },
