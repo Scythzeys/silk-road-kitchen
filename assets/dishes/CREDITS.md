@@ -24,3 +24,5 @@ to 600×600. The cropped versions keep the same licence as the original.
 | `halva.jpg` | [Halva 12-2015.jpg](https://commons.wikimedia.org/wiki/File:Halva_12-2015.jpg) | A.Savin | CC BY-SA 3.0 |
 
 Tashkent salad has no photo yet (nothing free on Commons), so the app shows an emoji there.
+
+`assets/images/home-plov.jpg` on the Home screen is a wider crop of the same plov photo (Postovalov, CC BY-SA 4.0).
