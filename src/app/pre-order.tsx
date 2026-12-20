@@ -21,12 +21,13 @@ const MAX_PER_DISH = 10;
 export default function PreOrderScreen() {
   const { mode } = useLocalSearchParams<{ mode?: string }>();
   const withDishes = mode !== 'none';
-  const { draft, setDraft, service, myBookings, setMyBookings } = useBooking();
+  const { draft, setDraft, service, addBooking, customer } = useBooking();
 
   // quantity of every dish, by menu item id
   const [quantities, setQuantities] = useState<Record<string, number>>({});
-  const [name, setName] = useState('');
-  const [phone, setPhone] = useState('');
+  // filled in from the last booking
+  const [name, setName] = useState(customer?.name ?? '');
+  const [phone, setPhone] = useState(cleanPhone(customer?.phone ?? ''));
   const [triedToConfirm, setTriedToConfirm] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const saving = useRef(false); // so a double tap doesn't make 2 bookings
@@ -60,7 +61,7 @@ export default function PreOrderScreen() {
     try {
       const customer = new Customer(name.trim(), '+998' + phone);
       const booking = service.createBooking(customer, table, draft.date, draft.time, draft.guests, withDishes ? chosen : []);
-      setMyBookings([...myBookings, booking]);
+      addBooking(booking);
       setDraft(null);
       router.dismissAll();
       router.replace({ pathname: '/booking-confirmed', params: { id: booking.id } });
