@@ -3,6 +3,7 @@ import { ScrollView, StyleSheet, Text, View } from 'react-native';
 
 import { BigButton } from '@/components/big-button';
 import { DishPhoto } from '@/components/dish-photo';
+import { DISH_PHOTOS } from '@/data/dish-photos';
 import { findMenuItem } from '@/data/menu';
 import { Colors, FontSize, Fonts, Spacing } from '@/constants/theme';
 
@@ -23,7 +24,8 @@ export default function DishDetailsScreen() {
     <ScrollView contentContainerStyle={styles.content}>
       <Stack.Screen options={{ title: item.name }} />
       <View style={styles.photo}>
-        <DishPhoto item={item} size={220} />
+        <DishPhoto item={item} size={260} />
+        {DISH_PHOTOS[item.id] && <Text style={styles.credit}>Photo: {DISH_PHOTOS[item.id].credit}</Text>}
       </View>
       <Text style={styles.name}>{item.name}</Text>
       <Text style={styles.price}>{item.formatPrice()}</Text>
@@ -36,7 +38,8 @@ export default function DishDetailsScreen() {
 
 const styles = StyleSheet.create({
   content: { padding: Spacing.l, gap: Spacing.s, maxWidth: 640, width: '100%', alignSelf: 'center' },
-  photo: { alignItems: 'center', marginBottom: Spacing.m },
+  photo: { alignItems: 'center', marginBottom: Spacing.m, gap: Spacing.xs },
+  credit: { fontSize: 13, color: Colors.textSecondary },
   name: { fontSize: FontSize.hero, fontFamily: Fonts.display, color: Colors.text },
   price: { fontSize: FontSize.large, fontWeight: '700', color: Colors.primary },
   time: { fontSize: FontSize.body, color: Colors.textSecondary },
