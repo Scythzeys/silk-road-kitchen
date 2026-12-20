@@ -3,6 +3,7 @@ import { createContext, ReactNode, useContext, useMemo, useState } from 'react';
 import { otherGuestsBookings, TABLES } from '@/data/tables';
 import { Booking } from '@/models/booking';
 import { BookingService } from '@/services/booking-service';
+import { kitchen } from '@/services/kitchen';
 import { nextDays } from '@/utils/time';
 
 // what the guest has chosen so far on the Book a table screen
@@ -30,7 +31,7 @@ export function BookingProvider({ children }: { children: ReactNode }) {
   const [myBookings, setMyBookings] = useState<Booking[]>([]);
   const [draft, setDraft] = useState<Draft | null>(null);
 
-  const service = useMemo(() => new BookingService(TABLES, [...OTHER_BOOKINGS, ...myBookings]), [myBookings]);
+  const service = useMemo(() => new BookingService(TABLES, [...OTHER_BOOKINGS, ...myBookings], kitchen), [myBookings]);
 
   return (
     <BookingContext.Provider value={{ myBookings, setMyBookings, draft, setDraft, service }}>

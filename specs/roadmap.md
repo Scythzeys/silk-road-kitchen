@@ -22,11 +22,11 @@ and merged on its own.
 - [x] Book a table screen: date, time, guests, "Check availability"
 - [x] Show "table is free" or "no free table" + other times
 
-## Phase 4 — Pre-order
-- [ ] `PreOrder` and `OrderItem` classes
-- [ ] Pre-order screen with − / + for each dish, total, kitchen start time
-- [ ] Name + phone, "Confirm booking", send the order to the (fake) kitchen
-- [ ] Booking confirmed screen with the booking number
+## Phase 4 — Pre-order ✅
+- [x] `PreOrder` and `OrderItem` classes
+- [x] Pre-order screen with − / + for each dish, total, kitchen start time
+- [x] Name + phone, "Confirm booking", send the order to the (fake) kitchen
+- [x] Booking confirmed screen with the booking number
 
 ## Phase 5 — My Bookings
 - [ ] Save bookings with AsyncStorage
