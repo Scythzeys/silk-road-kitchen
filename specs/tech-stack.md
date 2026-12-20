@@ -15,7 +15,7 @@
 ## Design rules (for Aziza's parents)
 - Text at least 18, titles 24–30
 - Buttons at least 56 px high, anything you tap at least 48 px
-- Colours (phase 6): lapis blue `#1B3A6B`, turquoise `#1E8C93`, gold `#C99A2E` (ornament only),
+- Colours (phase 6, then purple): plum `#4B2A7B`, turquoise `#1E8C93`, gold `#C99A2E` (ornament only),
   glaze white background `#F3F6F8`, ink text `#14213A`, pomegranate `#B3261E` for cancel
 - Titles in Philosopher (`@expo-google-fonts/philosopher`), normal text in the system font
 - Only light theme

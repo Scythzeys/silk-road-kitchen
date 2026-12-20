@@ -1,18 +1,18 @@
 // colours and sizes for the whole app (design rules are in specs/tech-stack.md)
 
 export const Colors = {
-  primary: '#1B3A6B', // lapis blue, like the Registan tiles
-  primaryPressed: '#12294D',
+  primary: '#4B2A7B', // deep plum purple
+  primaryPressed: '#361D5C',
   accent: '#C99A2E', // gold: ornament and small details only, never text on white
   accentLight: '#F6ECD4',
   tile: '#1E8C93', // turquoise
   tileLight: '#DFF2F2',
-  background: '#F3F6F8', // glaze white
+  background: '#F6F3FA', // light lavender white
   card: '#FFFFFF',
   text: '#14213A', // ink
   textSecondary: '#55627A',
   textOnBlue: '#F4EFE3',
-  border: '#D6DEE8',
+  border: '#DDD5EA',
   success: '#1E8C93',
   successLight: '#DFF2F2',
   danger: '#B3261E', // pomegranate
