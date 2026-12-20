@@ -10,7 +10,7 @@
 | Saving bookings | AsyncStorage (`@react-native-async-storage/async-storage`) | Simple, works on phone and web, bookings survive a restart |
 | State | React Context | Screens need to share the booking in progress; no extra library needed |
 | Styling | `StyleSheet` + `src/constants/theme.ts` | No UI library |
-| Dish photos | Emoji on a coloured square for now | We don't have real photos from the restaurant yet |
+| Dish photos | Free photos from Wikimedia Commons in `assets/dishes/` (credits in `CREDITS.md`), emoji if there is no photo | The restaurant has no photos of its own yet |
 
 ## Design rules (for Aziza's parents)
 - Text at least 18, titles 24–30

@@ -39,5 +39,9 @@ and merged on its own.
 - [x] Ornament stripe under the headers and on the tab bar
 - [x] New Home top part and picture
 
+## Phase 7 — Dish photos ✅
+- [x] Free photos of the dishes from Wikimedia Commons, with credits
+- [x] Show them on Menu, Dish details and Pre-order
+
 Later (not planned yet): online payment, reviews, loyalty points, Uzbek and Russian,
 a real server and a screen for the kitchen.
