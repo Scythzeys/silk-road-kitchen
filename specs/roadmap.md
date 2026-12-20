@@ -15,12 +15,12 @@ and merged on its own.
 - [x] Menu screen grouped by category, with photo, name and price in UZS
 - [x] Dish details screen
 
-## Phase 3 — Book a table
-- [ ] `Customer`, `Table`, `Booking` classes
-- [ ] Fake tables and some already booked slots for Friday/Saturday evening
-- [ ] `BookingService`: find a free table, suggest other times
-- [ ] Book a table screen: date, time, guests, "Check availability"
-- [ ] Show "table is free" or "no free table" + other times
+## Phase 3 — Book a table ✅
+- [x] `Customer`, `Table`, `Booking` classes
+- [x] Fake tables and some already booked slots for Friday/Saturday evening
+- [x] `BookingService`: find a free table, suggest other times
+- [x] Book a table screen: date, time, guests, "Check availability"
+- [x] Show "table is free" or "no free table" + other times
 
 ## Phase 4 — Pre-order
 - [ ] `PreOrder` and `OrderItem` classes
