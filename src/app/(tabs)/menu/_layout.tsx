@@ -12,6 +12,7 @@ export default function MenuStack() {
         contentStyle: { backgroundColor: Colors.background },
       }}>
       <Stack.Screen name="index" options={{ title: 'Menu' }} />
+      <Stack.Screen name="[id]" options={{ title: 'Dish details', headerBackTitle: 'Menu' }} />
     </Stack>
   );
 }
