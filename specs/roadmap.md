@@ -28,11 +28,11 @@ and merged on its own.
 - [x] Name + phone, "Confirm booking", send the order to the (fake) kitchen
 - [x] Booking confirmed screen with the booking number
 
-## Phase 5 — My Bookings
-- [ ] Save bookings with AsyncStorage
-- [ ] My bookings screen with all bookings and their status
-- [ ] Cancel a booking
-- [ ] Remember name and phone for next time
+## Phase 5 — My Bookings ✅
+- [x] Save bookings with AsyncStorage
+- [x] My bookings screen with all bookings and their status
+- [x] Cancel a booking
+- [x] Remember name and phone for next time
 
 Later (not planned yet): online payment, reviews, loyalty points, Uzbek and Russian,
 a real server and a screen for the kitchen.

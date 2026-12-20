@@ -8,8 +8,10 @@ import { useBooking } from '@/state/booking-context';
 
 export default function BookingConfirmedScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
-  const { myBookings } = useBooking();
+  const { myBookings, loaded } = useBooking();
   const booking = myBookings.find((b) => b.id === id);
+
+  if (!loaded) return <Text style={styles.note}>Loading…</Text>;
 
   if (!booking) {
     return (
