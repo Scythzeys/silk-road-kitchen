@@ -10,10 +10,10 @@ and merged on its own.
 - [x] Home screen as in `docs/wireframes/`: restaurant name, photo, opening
       hours, "Book a table" and "View menu" buttons
 
-## Phase 2 — Menu
-- [ ] Mock data for menu items, following the `MenuItem` class
-- [ ] Menu screen grouped by category, with photo, name and price in UZS
-- [ ] Dish details screen
+## Phase 2 — Menu ✅
+- [x] Mock data for menu items, following the `MenuItem` class
+- [x] Menu screen grouped by category, with photo, name and price in UZS
+- [x] Dish details screen
 
 ## Phase 3 — Book a table
 - [ ] `Customer`, `Table`, `Booking` classes
