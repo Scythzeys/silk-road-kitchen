@@ -1,65 +1,44 @@
-/**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://unistyl.es/), etc.
- */
-
-import '@/global.css';
-
-import { Platform } from 'react-native';
+// colours and sizes for the whole app (design rules are in specs/tech-stack.md)
 
 export const Colors = {
-  light: {
-    text: '#000000',
-    background: '#ffffff',
-    backgroundElement: '#F0F0F3',
-    backgroundSelected: '#E0E1E6',
-    textSecondary: '#60646C',
-  },
-  dark: {
-    text: '#ffffff',
-    background: '#000000',
-    backgroundElement: '#212225',
-    backgroundSelected: '#2E3135',
-    textSecondary: '#B0B4BA',
-  },
-} as const;
+  primary: '#B5452B', // terracotta: main buttons
+  primaryPressed: '#8E3420',
+  accent: '#E0A526', // saffron: highlights
+  accentLight: '#FBEBC4',
+  background: '#FBF6EE', // cream
+  card: '#FFFFFF',
+  text: '#2B1D14', // dark brown
+  textSecondary: '#6B5A4E',
+  border: '#E3D6C6',
+  success: '#2E7D32',
+  successLight: '#E3F1E4',
+  danger: '#C62828',
+  dangerLight: '#FBE4E4',
+  disabled: '#CFC4B8',
+  white: '#FFFFFF',
+};
 
-export type ThemeColor = keyof typeof Colors.light & keyof typeof Colors.dark;
-
-export const Fonts = Platform.select({
-  ios: {
-    // iOS `UIFontDescriptorSystemDesignDefault`
-    sans: 'system-ui',
-    // iOS `UIFontDescriptorSystemDesignSerif`
-    serif: 'ui-serif',
-    // iOS `UIFontDescriptorSystemDesignRounded`
-    rounded: 'ui-rounded',
-    // iOS `UIFontDescriptorSystemDesignMonospaced`
-    mono: 'ui-monospace',
-  },
-  default: {
-    sans: 'normal',
-    serif: 'serif',
-    rounded: 'normal',
-    mono: 'monospace',
-  },
-  web: {
-    sans: 'var(--font-display)',
-    serif: 'var(--font-serif)',
-    rounded: 'var(--font-rounded)',
-    mono: 'var(--font-mono)',
-  },
-});
+export const FontSize = {
+  small: 16,
+  body: 18,
+  large: 22,
+  title: 26,
+  hero: 30,
+};
 
 export const Spacing = {
-  half: 2,
-  one: 4,
-  two: 8,
-  three: 16,
-  four: 24,
-  five: 32,
-  six: 64,
-} as const;
+  xs: 4,
+  s: 8,
+  m: 16,
+  l: 24,
+  xl: 32,
+};
 
-export const BottomTabInset = Platform.select({ ios: 50, android: 80 }) ?? 0;
-export const MaxContentWidth = 800;
+export const Radius = {
+  s: 8,
+  m: 14,
+  l: 20,
+};
+
+// Aziza: big buttons
+export const ButtonHeight = 56;
