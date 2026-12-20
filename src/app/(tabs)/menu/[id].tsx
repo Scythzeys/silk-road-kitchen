@@ -4,7 +4,7 @@ import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import { BigButton } from '@/components/big-button';
 import { DishPhoto } from '@/components/dish-photo';
 import { findMenuItem } from '@/data/menu';
-import { Colors, FontSize, Spacing } from '@/constants/theme';
+import { Colors, FontSize, Fonts, Spacing } from '@/constants/theme';
 
 export default function DishDetailsScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -37,7 +37,7 @@ export default function DishDetailsScreen() {
 const styles = StyleSheet.create({
   content: { padding: Spacing.l, gap: Spacing.s, maxWidth: 640, width: '100%', alignSelf: 'center' },
   photo: { alignItems: 'center', marginBottom: Spacing.m },
-  name: { fontSize: FontSize.title, fontWeight: '800', color: Colors.text },
+  name: { fontSize: FontSize.hero, fontFamily: Fonts.display, color: Colors.text },
   price: { fontSize: FontSize.large, fontWeight: '700', color: Colors.primary },
   time: { fontSize: FontSize.body, color: Colors.textSecondary },
   description: { fontSize: FontSize.body, color: Colors.text, lineHeight: 27, marginTop: Spacing.s },

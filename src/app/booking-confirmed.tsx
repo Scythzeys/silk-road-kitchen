@@ -3,7 +3,7 @@ import { ScrollView, StyleSheet, Text, View } from 'react-native';
 
 import { BigButton } from '@/components/big-button';
 import { BookingDetails } from '@/components/booking-details';
-import { Colors, FontSize, Radius, Spacing } from '@/constants/theme';
+import { Colors, FontSize, Fonts, Radius, Spacing } from '@/constants/theme';
 import { useBooking } from '@/state/booking-context';
 
 export default function BookingConfirmedScreen() {
@@ -63,7 +63,7 @@ const styles = StyleSheet.create({
     marginTop: Spacing.m,
   },
   checkMark: { fontSize: 52, color: Colors.success, fontWeight: '800' },
-  title: { fontSize: FontSize.title, fontWeight: '800', color: Colors.text, textAlign: 'center' },
+  title: { fontSize: FontSize.hero, fontFamily: Fonts.display, color: Colors.text, textAlign: 'center' },
   numberLabel: { fontSize: FontSize.body, color: Colors.textSecondary, textAlign: 'center' },
   number: { fontSize: 34, fontWeight: '900', color: Colors.primary, textAlign: 'center', letterSpacing: 2 },
   card: { backgroundColor: Colors.card, borderRadius: Radius.m, borderWidth: 1, borderColor: Colors.border, padding: Spacing.m },

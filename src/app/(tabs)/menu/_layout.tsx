@@ -1,16 +1,10 @@
 import { Stack } from 'expo-router';
 
-import { Colors } from '@/constants/theme';
+import { stackScreenOptions } from '@/constants/navigation';
 
 export default function MenuStack() {
   return (
-    <Stack
-      screenOptions={{
-        headerStyle: { backgroundColor: Colors.background },
-        headerTintColor: Colors.primary,
-        headerTitleStyle: { color: Colors.text, fontSize: 20, fontWeight: '700' },
-        contentStyle: { backgroundColor: Colors.background },
-      }}>
+    <Stack screenOptions={stackScreenOptions}>
       <Stack.Screen name="index" options={{ title: 'Menu' }} />
       <Stack.Screen name="[id]" options={{ title: 'Dish details', headerBackTitle: 'Menu' }} />
     </Stack>

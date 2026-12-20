@@ -34,5 +34,10 @@ and merged on its own.
 - [x] Cancel a booking
 - [x] Remember name and phone for next time
 
+## Phase 6 — Silk Road style ✅
+- [x] Our own look: Registan blue, turquoise and gold, Philosopher font for titles
+- [x] Ornament stripe under the headers and on the tab bar
+- [x] New Home top part and picture
+
 Later (not planned yet): online payment, reviews, loyalty points, Uzbek and Russian,
 a real server and a screen for the kitchen.

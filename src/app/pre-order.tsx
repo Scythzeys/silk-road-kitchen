@@ -7,7 +7,7 @@ import { DishPhoto } from '@/components/dish-photo';
 import { Stepper } from '@/components/stepper';
 import { TextField } from '@/components/text-field';
 import { MENU, menuByCategory } from '@/data/menu';
-import { Colors, FontSize, Radius, Spacing } from '@/constants/theme';
+import { Colors, FontSize, Fonts, Radius, Spacing } from '@/constants/theme';
 import { Customer } from '@/models/customer';
 import { PreOrder } from '@/models/pre-order';
 import { useBooking } from '@/state/booking-context';
@@ -161,12 +161,12 @@ export default function PreOrderScreen() {
 const styles = StyleSheet.create({
   content: { padding: Spacing.m, gap: Spacing.m, paddingBottom: Spacing.xl, maxWidth: 640, width: '100%', alignSelf: 'center' },
   empty: { flex: 1, padding: Spacing.l, gap: Spacing.l, justifyContent: 'center' },
-  title: { fontSize: FontSize.title, fontWeight: '800', color: Colors.text },
+  title: { fontSize: FontSize.title, fontFamily: Fonts.display, color: Colors.text },
   summary: { backgroundColor: Colors.accentLight, borderRadius: Radius.m, padding: Spacing.m },
   summaryText: { fontSize: FontSize.body, fontWeight: '700', color: Colors.text },
   hint: { fontSize: FontSize.body, color: Colors.textSecondary },
   section: { gap: Spacing.s },
-  heading: { fontSize: FontSize.large, fontWeight: '800', color: Colors.text, marginTop: Spacing.s },
+  heading: { fontSize: FontSize.title, fontFamily: Fonts.display, color: Colors.primary, marginTop: Spacing.s },
   row: {
     flexDirection: 'row',
     alignItems: 'center',
@@ -180,9 +180,9 @@ const styles = StyleSheet.create({
   rowText: { flex: 1 },
   name: { fontSize: FontSize.body, fontWeight: '700', color: Colors.text },
   price: { fontSize: FontSize.small, color: Colors.textSecondary },
-  totalBox: { borderTopWidth: 2, borderTopColor: Colors.text, paddingTop: Spacing.m, gap: Spacing.xs },
+  totalBox: { borderTopWidth: 3, borderTopColor: Colors.accent, paddingTop: Spacing.m, gap: Spacing.xs },
   totalRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'baseline' },
-  totalLabel: { fontSize: FontSize.title, fontWeight: '800', color: Colors.text },
+  totalLabel: { fontSize: FontSize.title, fontFamily: Fonts.display, color: Colors.text },
   totalValue: { fontSize: FontSize.title, fontWeight: '800', color: Colors.primary },
   kitchen: { fontSize: FontSize.body, color: Colors.textSecondary },
   errorBox: { backgroundColor: Colors.dangerLight, borderColor: Colors.danger, borderWidth: 2, borderRadius: Radius.m, padding: Spacing.m, gap: Spacing.m },
