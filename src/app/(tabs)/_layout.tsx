@@ -1,11 +1,22 @@
 import { Tabs } from 'expo-router/js-tabs';
-import { Text } from 'react-native';
+import { Text, View } from 'react-native';
+
+import { OrnamentBand } from '@/components/ornament';
 
 import { Colors } from '@/constants/theme';
 
 // emoji as tab icons, so we don't need an icon library
 function TabIcon({ emoji, focused }: { emoji: string; focused: boolean }) {
-  return <Text style={{ fontSize: 26, opacity: focused ? 1 : 0.55 }}>{emoji}</Text>;
+  return <Text style={{ fontSize: 26, opacity: focused ? 1 : 0.6 }}>{emoji}</Text>;
+}
+
+// blue tab bar with the ornament on top
+function TabBarBackground() {
+  return (
+    <View style={{ flex: 1, backgroundColor: Colors.primary }}>
+      <OrnamentBand />
+    </View>
+  );
 }
 
 export default function TabLayout() {
@@ -13,9 +24,10 @@ export default function TabLayout() {
     <Tabs
       screenOptions={{
         headerShown: false,
-        tabBarActiveTintColor: Colors.primary,
-        tabBarInactiveTintColor: Colors.textSecondary,
-        tabBarStyle: { height: 76, paddingTop: 6, paddingBottom: 10, backgroundColor: Colors.card },
+        tabBarActiveTintColor: Colors.accent,
+        tabBarInactiveTintColor: '#B8C6DD',
+        tabBarBackground: () => <TabBarBackground />,
+        tabBarStyle: { height: 92, paddingTop: 22, paddingBottom: 10, borderTopWidth: 0 },
         tabBarLabelStyle: { fontSize: 15, fontWeight: '700' },
         sceneStyle: { backgroundColor: Colors.background },
       }}>

@@ -4,7 +4,8 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { BigButton } from '@/components/big-button';
 import { BookingCard } from '@/components/booking-card';
-import { Colors, FontSize, Spacing } from '@/constants/theme';
+import { OrnamentBand } from '@/components/ornament';
+import { Colors, FontSize, Fonts, Spacing } from '@/constants/theme';
 import { Booking } from '@/models/booking';
 import { useBooking } from '@/state/booking-context';
 import { isFarEnoughAhead } from '@/utils/time';
@@ -26,8 +27,11 @@ export default function BookingsScreen() {
 
   return (
     <SafeAreaView style={styles.safe} edges={['top']}>
-      <ScrollView contentContainerStyle={styles.content}>
+      <View style={styles.top}>
         <Text style={styles.title}>My bookings</Text>
+      </View>
+      <OrnamentBand />
+      <ScrollView style={styles.scroll} contentContainerStyle={styles.content}>
 
         {!loaded && <Text style={styles.text}>Loading…</Text>}
 
@@ -58,10 +62,12 @@ export default function BookingsScreen() {
 }
 
 const styles = StyleSheet.create({
-  safe: { flex: 1, backgroundColor: Colors.background },
+  safe: { flex: 1, backgroundColor: Colors.primary },
   content: { padding: Spacing.m, gap: Spacing.m, paddingBottom: Spacing.xl, maxWidth: 640, width: '100%', alignSelf: 'center' },
-  title: { fontSize: FontSize.hero, fontWeight: '800', color: Colors.text, textAlign: 'center' },
-  heading: { fontSize: FontSize.large, fontWeight: '800', color: Colors.text, marginTop: Spacing.s },
+  top: { backgroundColor: Colors.primary, paddingVertical: Spacing.m },
+  title: { fontSize: FontSize.hero, fontFamily: Fonts.display, color: Colors.textOnBlue, textAlign: 'center' },
+  scroll: { backgroundColor: Colors.background },
+  heading: { fontSize: FontSize.title, fontFamily: Fonts.display, color: Colors.primary, marginTop: Spacing.s },
   text: { fontSize: FontSize.body, color: Colors.textSecondary, textAlign: 'center' },
   empty: { gap: Spacing.m, marginTop: Spacing.xl },
   emptyIcon: { fontSize: 56, textAlign: 'center' },

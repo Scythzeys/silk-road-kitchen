@@ -1,21 +1,29 @@
 // colours and sizes for the whole app (design rules are in specs/tech-stack.md)
 
 export const Colors = {
-  primary: '#B5452B', // terracotta: main buttons
-  primaryPressed: '#8E3420',
-  accent: '#E0A526', // saffron: highlights
-  accentLight: '#FBEBC4',
-  background: '#FBF6EE', // cream
+  primary: '#1B3A6B', // lapis blue, like the Registan tiles
+  primaryPressed: '#12294D',
+  accent: '#C99A2E', // gold: ornament and small details only, never text on white
+  accentLight: '#F6ECD4',
+  tile: '#1E8C93', // turquoise
+  tileLight: '#DFF2F2',
+  background: '#F3F6F8', // glaze white
   card: '#FFFFFF',
-  text: '#2B1D14', // dark brown
-  textSecondary: '#6B5A4E',
-  border: '#E3D6C6',
-  success: '#2E7D32',
-  successLight: '#E3F1E4',
-  danger: '#C62828',
-  dangerLight: '#FBE4E4',
-  disabled: '#CFC4B8',
+  text: '#14213A', // ink
+  textSecondary: '#55627A',
+  textOnBlue: '#F4EFE3',
+  border: '#D6DEE8',
+  success: '#1E8C93',
+  successLight: '#DFF2F2',
+  danger: '#B3261E', // pomegranate
+  dangerLight: '#FBE5E3',
+  disabled: '#B9C3D0',
   white: '#FFFFFF',
+};
+
+// titles only, normal text stays in the system font so it's easy to read
+export const Fonts = {
+  display: 'Philosopher_700Bold',
 };
 
 export const FontSize = {

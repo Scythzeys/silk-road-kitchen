@@ -6,7 +6,7 @@ import { BigButton } from '@/components/big-button';
 import { ChoiceButton } from '@/components/choice-button';
 import { Stepper } from '@/components/stepper';
 import { MAX_GUESTS } from '@/data/tables';
-import { Colors, FontSize, Radius, Spacing } from '@/constants/theme';
+import { Colors, FontSize, Fonts, Radius, Spacing } from '@/constants/theme';
 import { useBooking } from '@/state/booking-context';
 import { allSlots, availableTimes, formatDay, nextDays, toMinutes } from '@/utils/time';
 
@@ -167,7 +167,7 @@ export default function BookScreen() {
 
 const styles = StyleSheet.create({
   content: { padding: Spacing.m, gap: Spacing.m, paddingBottom: Spacing.xl, maxWidth: 640, width: '100%', alignSelf: 'center' },
-  label: { fontSize: FontSize.large, fontWeight: '800', color: Colors.text },
+  label: { fontSize: FontSize.title, fontFamily: Fonts.display, color: Colors.primary },
   note: { fontSize: FontSize.small, color: Colors.textSecondary },
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: Spacing.s },
   dayButton: { width: '31.5%' },
@@ -176,6 +176,6 @@ const styles = StyleSheet.create({
   result: { borderRadius: Radius.m, padding: Spacing.m, gap: Spacing.m, borderWidth: 2 },
   free: { backgroundColor: Colors.successLight, borderColor: Colors.success },
   busy: { backgroundColor: Colors.dangerLight, borderColor: Colors.danger },
-  resultTitle: { fontSize: FontSize.large, fontWeight: '800', color: Colors.text },
+  resultTitle: { fontSize: FontSize.title, fontFamily: Fonts.display, color: Colors.text },
   resultText: { fontSize: FontSize.body, color: Colors.text },
 });

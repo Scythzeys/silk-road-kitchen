@@ -4,7 +4,7 @@ import { Pressable, ScrollView, ScrollViewInstance, StyleSheet, Text, View } fro
 
 import { DishPhoto } from '@/components/dish-photo';
 import { CATEGORIES, menuByCategory } from '@/data/menu';
-import { Colors, FontSize, Radius, Spacing } from '@/constants/theme';
+import { Colors, FontSize, Fonts, Radius, Spacing } from '@/constants/theme';
 
 const SECTIONS = menuByCategory();
 
@@ -74,7 +74,7 @@ const styles = StyleSheet.create({
   chipPressed: { backgroundColor: Colors.accentLight },
   chipText: { fontSize: FontSize.small, fontWeight: '700', color: Colors.primary },
   list: { paddingHorizontal: Spacing.m, paddingBottom: Spacing.xl, maxWidth: 640, width: '100%', alignSelf: 'center' },
-  heading: { fontSize: FontSize.large, fontWeight: '800', color: Colors.text, paddingTop: Spacing.l, paddingBottom: Spacing.s },
+  heading: { fontSize: FontSize.title, fontFamily: Fonts.display, color: Colors.primary, paddingTop: Spacing.l, paddingBottom: Spacing.s },
   row: {
     flexDirection: 'row',
     alignItems: 'center',
