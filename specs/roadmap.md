@@ -5,6 +5,7 @@ and merged on its own.
 
 ## Phase 1 — Home screen
 - [ ] Remove the example code of the Expo template (`npm run reset-project`)
+- [ ] Theme: colours, font sizes, button height
 - [ ] Tab bar with Home, Menu and My Bookings
 - [ ] Home screen as in `docs/wireframes/`: restaurant name, photo, opening
       hours, "Book a table" and "View menu" buttons
@@ -15,12 +16,23 @@ and merged on its own.
 - [ ] Dish details screen
 
 ## Phase 3 — Book a table
-- [ ] TODO: use your wireframes and the sequence diagram
+- [ ] `Customer`, `Table`, `Booking` classes
+- [ ] Fake tables and some already booked slots for Friday/Saturday evening
+- [ ] `BookingService`: find a free table, suggest other times
+- [ ] Book a table screen: date, time, guests, "Check availability"
+- [ ] Show "table is free" or "no free table" + other times
 
 ## Phase 4 — Pre-order
-- [ ] TODO
+- [ ] `PreOrder` and `OrderItem` classes
+- [ ] Pre-order screen with − / + for each dish, total, kitchen start time
+- [ ] Name + phone, "Confirm booking", send the order to the (fake) kitchen
+- [ ] Booking confirmed screen with the booking number
 
 ## Phase 5 — My Bookings
-- [ ] TODO
+- [ ] Save bookings with AsyncStorage
+- [ ] My bookings screen with all bookings and their status
+- [ ] Cancel a booking
+- [ ] Remember name and phone for next time
 
-Later (not planned yet): online payment, reviews, loyalty points.
+Later (not planned yet): online payment, reviews, loyalty points, Uzbek and Russian,
+a real server and a screen for the kitchen.

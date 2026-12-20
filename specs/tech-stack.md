@@ -2,21 +2,48 @@
 
 | Layer | Choice | Why |
 |---|---|---|
-| Language | TypeScript | Types catch mistakes early, and the agent writes better code with them |
-| Framework | React Native with **Expo** | One codebase for Android and iPhone (Aziza's requirement) |
-| Navigation | Expo Router (file-based, tabs) | Comes with the default Expo template |
-| Data | Mock data in TypeScript files, no server yet | TODO: where do menu items and tables come from? |
-| Saving bookings | TODO: decide (for example, AsyncStorage on the phone) | TODO |
-| Styling | React Native `StyleSheet` | TODO: brand colours, font size for Aziza's parents |
+| Language | TypeScript (strict) | Types catch mistakes early, and the agent writes better code with them |
+| Framework | React Native with **Expo** (SDK 58) | One codebase for Android and iPhone (Aziza's requirement), runs in Expo Go |
+| Navigation | Expo Router, JS tabs (`expo-router/js-tabs`) + stacks | Comes with Expo. JS tabs look the same on Android, iPhone and web, and we can make the tab bar bigger |
+| Data | Mock data in `src/data/` (menu, tables, slots that are already taken) | No server yet. Same shape a server would send later |
+| Logic | `BookingService` in `src/services/` | One place to find tables and create bookings, like in the sequence diagram |
+| Saving bookings | AsyncStorage (`@react-native-async-storage/async-storage`) | Simple, works on phone and web, bookings survive a restart |
+| State | React Context | Screens need to share the booking in progress; no extra library needed |
+| Styling | `StyleSheet` + `src/constants/theme.ts` | No UI library |
+| Dish photos | Emoji on a coloured square for now | We don't have real photos from the restaurant yet |
+
+## Design rules (for Aziza's parents)
+- Text at least 18, titles 24–30
+- Buttons at least 56 px high, anything you tap at least 48 px
+- Colours: terracotta `#B5452B` for main buttons, saffron `#E0A526`,
+  cream background `#FBF6EE`, dark brown text `#2B1D14`
+- Only light theme
+- Prices like `65 000 UZS`
 
 ## Data model
-The data model follows the class diagram in `docs/uml/`. TODO: list the main
-types (classes) and their fields.
+From the class diagram (`docs/uml/`). One class per file in `src/models/`.
+
+- `Customer` — name, phone. `makeBooking(table, date, time, guests)`
+- `Booking` — date ("YYYY-MM-DD"), time ("HH:MM"), guests, status, confirmationNumber,
+  tableNumber, customer, preOrder (or null). `confirm()`, `cancel()`, `addPreOrder()`
+- `BookingStatus` — "requested" | "confirmed" | "cancelled"
+- `Table` — number, seats. `isFree(date, time, bookings)`
+- `PreOrder` — items, createdAt. `addItem()`, `total()`, `kitchenStartTime()`
+- `OrderItem` — menuItem, quantity. `subtotal()`
+- `MenuItem` — id, name, category, price (UZS), prepMinutes, photo, description. `formatPrice()`
+
+Rules we agreed on:
+- a booking takes the table for 2 hours
+- the app gives the smallest free table that fits the group
+- you have to book at least 2 hours before (Malika needs the time)
+- kitchen starts at booking time minus the longest cooking time of the ordered dishes
 
 ## Running the app
-- `npx expo start`, then scan the QR code with the Expo Go app,
+- `npm install`, `npx expo start`, then scan the QR code with Expo Go,
   or press `w` to open the app in a web browser.
+- `npx tsc --noEmit` has to pass.
 
 ## What we are not using
 - No backend server or database in the first version
-- TODO
+- No UI kit, no Redux or other state library
+- No payments, no push notifications, no login
